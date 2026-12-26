@@ -1,0 +1,3 @@
+Derives the analytical pseudo-first-order rate constant (k_{\text{obs}}) from a protonation pre-equilibrium and precursor complex mechanism.
+Nonlinear Least-Squares Parameter Estimation (SciPy.optimize.curve_fit): Fits pseudo-first-order UV-Vis absorbance decay curves (\lambda_{\max} = 600\text{ nm}) with uncertainty bounds (\pm 1\sigma) and residual diagnostics.
+Transition-State Thermodynamic Analysis (NumPy): Computes activation enthalpy (\Delta H^\ddagger), activation entropy (\Delta S^\ddagger), and Gibbs free energy (\Delta G^\ddagger_{298\text{K}}) via linearized Eyring–Polanyi regression.
